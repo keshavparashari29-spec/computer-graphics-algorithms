@@ -1,5 +1,4 @@
-
-Q1- Write a program to implement DDA Line Drawing Algorithm.
+// Q1- Write a program to implement DDA Line Drawing Algorithm.
 #include <stdio.h>
 #include <conio.h>
 #include <graphics.h>
