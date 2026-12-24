@@ -18,7 +18,7 @@ int main()
 
     dx = abs(x2 - x1);
     dy = abs(y2 - y1);
-    sx = x1 < x2 ? 1 : -1;
+    sx = x1 < x2 ? 1 : -1; 
     sy = y1 < y2 ? 1 : -1;
     err = dx - dy;
 
