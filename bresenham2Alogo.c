@@ -1,4 +1,4 @@
-#Q4- Write a program to draw a circle using the Bresenham Circle Algorithm.
+// #Q4- Write a program to draw a circle using the Bresenham Circle Algorithm.
 
 #include <stdio.h>
 #include <conio.h>
